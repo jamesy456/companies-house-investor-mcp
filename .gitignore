@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+*.sqlite
+.venv/
+*.egg-info/
+.pytest_cache/
+.cache/
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+*.sqlite

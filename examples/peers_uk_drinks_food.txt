@@ -1,0 +1,17 @@
+# One brand per line: a company name or an 8-character company number.
+# Lines starting with # are ignored, and so is anything after a # on a line. Edit freely.
+# Starting list of UK drinks and food brands that have publicly raised money
+# (crowdfunding, VC or private equity). Name search takes the top hit and can pick the
+# wrong company, so numbers are safer. The tool prints which company each line resolved to.
+#
+# Status from live runs with a real API key. Scanned filings (Tiny Rebel, BrewDog, Grenade) are only
+# read when `tesseract` and `pdftoppm` are installed; without them they show as "no list".
+Cawston Press            # live: list found
+Pip & Nut                # live: list found
+Huel                     # live: list found
+Rubies in the Rubble     # live: list found
+07582051                 # Tiny Rebel Limited: live: list exists but filing layout not readable (use the number: the name search is strict)
+BrewDog                  # live: BrewDog PLC, read by OCR; partial list (one class is on an enclosed CD) and in administration
+Rebel Kitchen            # live: resolved (match not double-checked), company dissolved, no list
+08415302                 # Fever-Tree Drinks PLC: live: no list
+06978658                 # Grenade (UK) Limited: live: scan, no readable list
